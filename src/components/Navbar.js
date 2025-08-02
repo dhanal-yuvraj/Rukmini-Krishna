@@ -15,12 +15,10 @@ const Navbar = () => {
       <div className="container mx-auto flex justify-between items-center h-full px-30">
         <a href="/" className="flex items-center">
           <div className="logo relative flex flex-col items-center mt-2.5">
-            {" "}
             {/* Adjusted margin-top */}
             <p className="text-2xl font-[Alegreya] m-0 p-0 leading-none mb-[-4rem]">
-              {" "}
               {/* Adjusted margin-bottom */}
-              VedicVani
+              RukminiKrishna
             </p>
             <img
               className="w-28 h-6 ml-1 mr-0 sm:ml-9 sm:mr-9"
@@ -43,43 +41,10 @@ const Navbar = () => {
           </li>
           <li>
             <Link
-              to="/api/resources"
-              className="text-[1rem] text-gray-900 font-bold text-decoration-none hover:text-blue-400"
-            >
-              Resources
-            </Link>
-          </li>
-          <li>
-            <Link
               to="/api/BhaktiGeet"
               className="text-[1rem] text-gray-900 font-bold text-decoration-none hover:text-blue-400"
             >
-              {/* Bhajan */}
               Bhakti Geet
-            </Link>
-          </li>
-          <li>
-            <Link
-              to="/api/chronicle"
-              className="text-[1rem] text-gray-900 font-bold text-decoration-none hover:text-blue-400"
-            >
-              Chronicles
-            </Link>
-          </li>
-          <li>
-            <Link
-              to="/api/aboutus"
-              className="text-[1rem] text-gray-900 font-bold text-decoration-none hover:text-blue-400"
-            >
-              About Us
-            </Link>
-          </li>
-          <li>
-            <Link
-              to="/contact"
-              className="text-[1rem] text-gray-900 font-bold text-decoration-none hover:text-blue-400"
-            >
-              Contact Us
             </Link>
           </li>
         </ul>
@@ -112,39 +77,11 @@ const Navbar = () => {
             Home
           </Link>
           <Link
-            to="/api/resources"
-            className="text-[1.5rem] text-white font-bold hover:text-yellow-300 transition duration-300"
-            onClick={() => setMenuOpen(false)}
-          >
-            Resources
-          </Link>
-          <Link
             to="/api/BhaktiGeet"
             className="text-[1.5rem] text-white font-bold hover:text-yellow-300 transition duration-300"
             onClick={() => setMenuOpen(false)}
           >
             Bhakti Geet
-          </Link>
-          <Link
-            to="/api/chronicle"
-            className="text-[1.5rem] text-white font-bold hover:text-yellow-300 transition duration-300"
-            onClick={() => setMenuOpen(false)}
-          >
-            Chronicles
-          </Link>
-          <Link
-            to="/api/aboutus"
-            className="text-[1.5rem] text-white font-bold hover:text-yellow-300 transition duration-300"
-            onClick={() => setMenuOpen(false)}
-          >
-            About Us
-          </Link>
-          <Link
-            to="/contact"
-            className="text-[1.5rem] text-white font-bold hover:text-yellow-300 transition duration-300"
-            onClick={() => setMenuOpen(false)}
-          >
-            Contact Us
           </Link>
         </div>
       )}
